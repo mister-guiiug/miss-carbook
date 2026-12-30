@@ -31,10 +31,10 @@
     "_pourquoiPreload": "Reposé le 16/09/2026 sur les mesures de la CI, pas du poste : un build local n’a pas les VITE_* de backend, le SDK correspondant disparaît du bundle et le total est SOUS-ESTIMÉ. Mesuré en CI 575.4 kB au total et 244.8 kB préchargés ; budgets à +10 %. Les valeurs posées depuis le poste (545 et 211) sortaient rouges."
   },
   "dependencies": {
-    "@sentry/react": "^11.29.0",
+    "@sentry/react": "^11.30.0",
     "@supabase/supabase-js": "^2.121.0",
     "jszip": "^3.10.2",
-    "posthog-js": "^1.467.13",
+    "posthog-js": "^1.467.17",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.8",
